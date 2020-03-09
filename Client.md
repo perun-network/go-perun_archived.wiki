@@ -37,7 +37,7 @@ When *Alice* wants to propose a state channel, *Bob* needs a way to react to thi
 Look at [newAcceptAllPropHandler](TODO) for a trivial implementation of the `Listener` interface.
 
 ### Step 4
-Create a [Client](https://pkg.go.dev/perun.network/go-perun/client?tab=doc#Client) instance which will manage all state channels and peers. After doing this, you will only need to interact with the Client.
+Create a [Client](https://pkg.go.dev/perun.network/go-perun/client?tab=doc#Client) object which will manage all state channels and peers. After doing this, you will only need to interact with the Client.
 Create a new `Client` by calling [New](https://pkg.go.dev/perun.network/go-perun/client?tab=doc#New).
 Arguments:
 - [Identity](https://pkg.go.dev/perun.network/go-perun/peer?tab=doc#Identity): `on-chain` Account, use the `Account` from Step 1
