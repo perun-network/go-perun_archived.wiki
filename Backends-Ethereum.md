@@ -22,7 +22,7 @@ To set up the ethereum backend, follow these steps:
 For the ContractInterface value, pass [ethclient.Dial()](https://pkg.go.dev/github.com/ethereum/go-ethereum/ethclient?tab=doc#Dial) (for a real ethereum blockchain) or [test.NewSimulatedBackend()](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel/test?tab=doc#NewSimulatedBackend) (for a simulated ethereum blockchain).
 For the keystore and account parameters, pass your Ethereum account and the Keystore it belongs to.
 
-1. Create an Ethereum [Funder](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel?tab=doc#Funder) and [Adjudicator](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel?tab=doc#Adjudicator) using [NewETHFunder()](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel?tab=doc#NewETHFunder) and [NewETHAdjudicator()](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel?tab=doc#NewETHAdjudicator), respectively.
+1. Create an Ethereum [Funder](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel?tab=doc#Funder) and [Adjudicator](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel?tab=doc#Adjudicator) using [NewETHFunder()](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel?tab=doc#NewETHFunder) and [NewAdjudicator()](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel?tab=doc#NewAdjudicator), respectively.
 Pass the ContractBackend and the address at which the contracts have been deployed in Ethereum.
 To create the adjudicator, also pass the on-chain address you want to use to withdraw your money.
 
