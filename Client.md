@@ -7,7 +7,7 @@ The participants will be called *Alice* and *Bob*.
 - You are able to fund *Alice*'s and *Bob*'s addresses.
 
 ### Step 0
-Set the `Backend`s and `App` that you want to use for the state channel ([explained here](/Backends/Backends)).
+Set the `Backend`s and `App` that you want to use for the state channel ([explained here](/perun-network/go-perun/wiki/Backends)).
 
 ### Step 1
 Create a `ContractBackend` with [NewContractBackend](https://pkg.go.dev/perun.network/go-perun/backend/ethereum/channel?tab=doc#NewContractBackend) to communicate with the Ethereum blockchain.
